@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a2b3c4d43e9cc6cdd182084f3157169, type: 3}
+  m_Name: AudioConfig_Default
+  m_EditorClassIdentifier: 
+  defaultMusicVolume: 0.65
+  defaultSfxVolume: 0.85
+  sfxVoicePoolSize: 10
+  combustionEngineLoop: {fileID: 8300000, guid: 8a2b3c4dbfde5398ce3428e02781df3e, type: 3}
+  electricEngineLoop: {fileID: 8300000, guid: 8a2b3c4ded41dc97c9659155492c1beb, type: 3}
+  engineVolumeScale: 0.42
+  musicTracks:
+  - trackId: music_menu
+    clip: {fileID: 8300000, guid: 8a2b3c4d947263b081592c7a275c60ee, type: 3}
+    volumeScale: 0.85
+  - trackId: music_countryside
+    clip: {fileID: 8300000, guid: 8a2b3c4db0baf06dcc32eda9797bdaa4, type: 3}
+    volumeScale: 0.78
+  - trackId: music_desert
+    clip: {fileID: 8300000, guid: 8a2b3c4d3568d0f408ef8193320a0fad, type: 3}
+    volumeScale: 0.78
+  - trackId: music_arctic
+    clip: {fileID: 8300000, guid: 8a2b3c4d3568d0f408ef8193320a0fad, type: 3}
+    volumeScale: 0.75
+  - trackId: music_moon
+    clip: {fileID: 8300000, guid: 8a2b3c4da8282bbeba03e0e77824cc6a, type: 3}
+    volumeScale: 0.75
+  - trackId: music_cave
+    clip: {fileID: 8300000, guid: 8a2b3c4da8282bbeba03e0e77824cc6a, type: 3}
+    volumeScale: 0.75
+  soundEffects:
+  - id: 1
+    clip: {fileID: 8300000, guid: 8a2b3c4d3349b23ee2d2739a0a16cbf5, type: 3}
+    volumeScale: 0.85
+    pitchVariance: 0.08
+  - id: 2
+    clip: {fileID: 8300000, guid: 8a2b3c4df613b2c6036008ebdad98abc, type: 3}
+    volumeScale: 0.95
+    pitchVariance: 0.04
+  - id: 3
+    clip: {fileID: 8300000, guid: 8a2b3c4d17d9f1c9938336911b3a9aa4, type: 3}
+    volumeScale: 0.8
+    pitchVariance: 0.05
+  - id: 4
+    clip: {fileID: 8300000, guid: 8a2b3c4df57e017fb98f297d76f6afd3, type: 3}
+    volumeScale: 0.55
+    pitchVariance: 0.1
+  - id: 5
+    clip: {fileID: 8300000, guid: 8a2b3c4d096774a756f5af629615bce0, type: 3}
+    volumeScale: 0.65
+    pitchVariance: 0.08
+  - id: 6
+    clip: {fileID: 8300000, guid: 8a2b3c4d71947c32f0772ad1ccde5096, type: 3}
+    volumeScale: 0.85
+    pitchVariance: 0.08
+  - id: 7
+    clip: {fileID: 8300000, guid: 8a2b3c4d613978f5a069fa82cc1f0425, type: 3}
+    volumeScale: 1
+    pitchVariance: 0.04
+  - id: 8
+    clip: {fileID: 8300000, guid: 8a2b3c4d5919a01e2470f92bd0cde652, type: 3}
+    volumeScale: 0.75
+    pitchVariance: 0.05
+  - id: 9
+    clip: {fileID: 8300000, guid: 8a2b3c4dbb0e0e4156e2d14606fd4c8c, type: 3}
+    volumeScale: 0.9
+    pitchVariance: 0.03
+  - id: 10
+    clip: {fileID: 8300000, guid: 8a2b3c4dfb5cf3a73375929e5c76f76f, type: 3}
+    volumeScale: 0.95
+    pitchVariance: 0
+  - id: 11
+    clip: {fileID: 8300000, guid: 8a2b3c4dfb5cf3a73375929e5c76f76f, type: 3}
+    volumeScale: 0.95
+    pitchVariance: 0
+  - id: 12
+    clip: {fileID: 8300000, guid: 8a2b3c4d8337881a3ce8e27f88a7e407, type: 3}
+    volumeScale: 0.95
+    pitchVariance: 0
+  - id: 13
+    clip: {fileID: 8300000, guid: 8a2b3c4d51f9dc080c7d3ede6aab0918, type: 3}
+    volumeScale: 0.9
+    pitchVariance: 0
+  - id: 14
+    clip: {fileID: 8300000, guid: 8a2b3c4d79c0d669c51ad5f3c26bb63d, type: 3}
+    volumeScale: 0.8
+    pitchVariance: 0
+  - id: 15
+    clip: {fileID: 8300000, guid: 8a2b3c4d4a4201bf7230af6c40390b07, type: 3}
+    volumeScale: 0.85
+    pitchVariance: 0
+  - id: 16
+    clip: {fileID: 8300000, guid: 8a2b3c4dd32198ca0c220bc2b6b38261, type: 3}
+    volumeScale: 0.9
+    pitchVariance: 0.05

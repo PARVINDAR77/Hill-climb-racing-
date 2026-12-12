@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a2b3c4d5e6f40028a1b2c3d4e5f0101, type: 3}
+  m_Name: LoadingScreenConfig
+  m_EditorClassIdentifier: 
+  studioLogo: {fileID: 21300000, guid: 2a2b3c4d5e6f40028a1b2c3d4e5f0021, type: 3}
+  gameLogo: {fileID: 21300000, guid: 2a2b3c4d5e6f40028a1b2c3d4e5f0022, type: 3}
+  splashBackgroundColor: {r: 0.07058824, g: 0.09411765, b: 0.14901961, a: 1}
+  targetSceneName: MainMenu
+  transitionDuration: 0.35
+  splashFadeInDuration: 0.35
+  splashVisibleDuration: 0.95
+  splashFadeOutDuration: 0.35
+  splashStartScale: 0.92
+  splashEndScale: 1.03
+  minimumLoadingDuration: 1.75
+  progressSmoothingSpeed: 2.2
+  appInitWeight: 0.15
+  servicesWeight: 0.15
+  sceneLoadWeight: 0.65
+  finalizationWeight: 0.05
+  initializingMessage: Initializing game
+  preparingResourcesMessage: Preparing game resources
+  loadingMenuMessage: Loading main menu
+  almostReadyMessage: Almost ready
+  readyMessage: Ready!
+  cloudMovementSpeed: 28
+  parallaxSpeed: 14
+  groundScrollSpeed: 180
+  vehicleAnimationSpeed: 2.6
+  vehicleBounceAmplitude: 6.5
+  wheelVisualRadiusPixels: 62
+  tipDisplayDuration: 3.5
+  tipFadeDuration: 0.25
+  gameplayTips:
+  - localizationKey: tip_gas_hills
+    defaultText: Use the gas pedal to climb steep hills.
+    refersToPlannedFeature: 1
+  - localizationKey: tip_air_balance
+    defaultText: Balance your vehicle while jumping.
+    refersToPlannedFeature: 1
+  - localizationKey: tip_collect_fuel
+    defaultText: Collect fuel to continue your adventure.
+    refersToPlannedFeature: 1
+  - localizationKey: tip_collect_coins
+    defaultText: Collect coins to upgrade your vehicle.
+    refersToPlannedFeature: 1
+  - localizationKey: tip_upgrade_tires
+    defaultText: Upgrade your tires for better grip.
+    refersToPlannedFeature: 1
+  - localizationKey: tip_upgrade_suspension
+    defaultText: Improve suspension for smoother landings.
+    refersToPlannedFeature: 1
+  - localizationKey: tip_downhill_control
+    defaultText: Control your speed on steep downhill roads.
+    refersToPlannedFeature: 1
+  - localizationKey: tip_protect_driver
+    defaultText: Avoid landing directly on the driver's head.
+    refersToPlannedFeature: 1
+  genericErrorMessage: Unable to start the game. Please try again.
+  missingConfigErrorMessage: Startup configuration could not be loaded.
+  missingSceneErrorMessage: Required game scene is unavailable.
+  retryButtonLabel: Retry
+  studioLogoAudioClip: {fileID: 0}
+  loadingIntroAudioClip: {fileID: 8300000, guid: 8a2b3c4d17d9f1c9938336911b3a9aa4, type: 3}
+  loadingMusicClip: {fileID: 8300000, guid: 8a2b3c4d947263b081592c7a275c60ee, type: 3}
+  startupAudioVolume: 0.75
+  audioFadeOutDuration: 0.3

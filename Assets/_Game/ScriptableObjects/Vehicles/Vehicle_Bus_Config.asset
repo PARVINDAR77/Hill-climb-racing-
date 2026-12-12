@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a2b3c4d5e6f40038a1b2c3d4e5f0101, type: 3}
+  m_Name: Vehicle_Bus_Config
+  m_EditorClassIdentifier: 
+  vehicleId: bus
+  displayName: Countryside Bus
+  description: Long chassis, huge fuel tank, and hilarious heavy bounce.
+  vehiclePrefab: {fileID: 100001, guid: ba2b3c4d16fde78d0c6cb69745080a02, type: 3}
+  previewSprite: {fileID: 21300000, guid: ea2b3c4d5e6f40168a1b2c3d4e5f0026, type: 3}
+  unlockCost: 12000
+  fuelCapacity: 135
+  baseFuelDrainPerSecond: 2.15
+  throttleFuelDrainPerSecond: 2.45
+  enginePitchBase: 0.64
+  enginePitchMax: 1.52
+  isElectricEngine: 0
+  exhaustLocalOffset: {x: -1.45, y: -0.08}
+  chassisMass: 3.45
+  gravityScale: 1
+  centerOfMassOffset: {x: 0.04, y: -0.20}
+  chassisLinearDamping: 0.03
+  chassisAngularDamping: 0.18
+  chassisMaterial: {fileID: 6200000, guid: 3a2b3c4d5e6f40038a1b2c3d4e5f0002, type: 2}
+  frontWheelMass: 0.68
+  rearWheelMass: 0.68
+  frontWheelRadius: 0.42
+  rearWheelRadius: 0.42
+  wheelLinearDamping: 0.02
+  wheelAngularDamping: 0.05
+  tireMaterial: {fileID: 6200000, guid: 3a2b3c4d5e6f40038a1b2c3d4e5f0001, type: 2}
+  drivetrainMode: 0
+  maxMotorSpeed: 1620
+  maxMotorTorque: 265
+  accelerationResponse: 7
+  reverseTorque: 210
+  brakingTorque: 290
+  maxForwardSpeed: 10.2
+  maxReverseSpeed: 5.2
+  brakeToReverseSpeedThreshold: 0.45
+  reverseExitSpeedThreshold: 0.75
+  forwardMotorSpeedSign: -1
+  torqueSpeedCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.6
+      value: 0.94
+      inSlope: -0.2
+      outSlope: -0.2
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0.48
+      inSlope: -1.1
+      outSlope: -1.1
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  frontSuspensionFrequency: 3.9
+  rearSuspensionFrequency: 3.9
+  frontDampingRatio: 0.52
+  rearDampingRatio: 0.52
+  suspensionAngle: 90
+  frontWheelAnchorOffset: {x: 1.3, y: -0.56}
+  rearWheelAnchorOffset: {x: -1, y: -0.56}
+  airRotationTorque: 28
+  maxAirAngularVelocity: 290
+  airControlResponse: 11
+  groundLayerMask:
+    serializedVersion: 2
+    m_Bits: 64
+  groundedGracePeriod: 0.03
+  minGroundNormalY: 0.15
+  simultaneousInputPriority: 0

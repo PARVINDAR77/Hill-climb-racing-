@@ -1,0 +1,133 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a2b3c4d5e6f40058a1b2c3d4e5f0101, type: 3}
+  m_Name: Camera_Countryside_Default
+  m_EditorClassIdentifier: 
+  defaultOrthographicSize: 5.5
+  minOrthographicSize: 4.5
+  maxOrthographicSize: 7.5
+  cameraZ: -10
+  forwardViewportX: 0.32
+  stationaryViewportX: 0.38
+  reverseViewportX: 0.62
+  vehicleViewportY: 0.45
+  horizontalDampingTime: 0.25
+  verticalDampingTime: 0.35
+  deadZoneWidth: 0.7
+  deadZoneHeight: 0.55
+  maxTrackingErrorX: 3.5
+  maxTrackingErrorY: 3
+  baseLookAhead: 3
+  maxLookAhead: 5
+  lookAheadSpeedReference: 12
+  lookAheadSpeedCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0.7
+      outSlope: 0.7
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.35
+      value: 0.25
+      inSlope: 1.1
+      outSlope: 1.1
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.75
+      value: 0.8
+      inSlope: 1.1
+      outSlope: 1.1
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0.6
+      outSlope: 0.6
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  directionChangeThreshold: 0.85
+  reverseLookAheadFactor: 0.7
+  lookAheadDampingTime: 0.4
+  zoomSpeedReference: 14
+  speedZoomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0.7
+      outSlope: 0.7
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.35
+      value: 0.25
+      inSlope: 1.1
+      outSlope: 1.1
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.75
+      value: 0.8
+      inSlope: 1.1
+      outSlope: 1.1
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0.6
+      outSlope: 0.6
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  maxSpeedZoomAddition: 1
+  zoomDampingTime: 0.5
+  maxAirborneZoomAddition: 1
+  terrainAwareZoomWeight: 0.45
+  speedFilterRate: 4.5
+  airborneTrackingThreshold: 0.22
+  groundedGracePeriod: 0.12
+  airborneVerticalInfluence: 0.65
+  landingRecoveryDuration: 0.45
+  enableCameraShake: 0
+  terrainSampleCount: 4
+  terrainLookAheadSpan: 14
+  terrainVerticalInfluence: 0.28
+  maxVerticalTerrainBias: 1.8

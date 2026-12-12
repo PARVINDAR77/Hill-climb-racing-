@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a2b3c4d5e6f40038a1b2c3d4e5f0101, type: 3}
+  m_Name: Vehicle_MonsterTruck_Config
+  m_EditorClassIdentifier: 
+  vehicleId: monster_truck
+  displayName: Crusher Monster
+  description: Oversized tires and plush high-travel AWD suspension.
+  vehiclePrefab: {fileID: 100001, guid: ba2b3c4d3da16c387ac8c39b203da6d1, type: 3}
+  previewSprite: {fileID: 21300000, guid: ea2b3c4d5e6f40168a1b2c3d4e5f0023, type: 3}
+  unlockCost: 8000
+  fuelCapacity: 112
+  baseFuelDrainPerSecond: 2.10
+  throttleFuelDrainPerSecond: 2.35
+  enginePitchBase: 0.68
+  enginePitchMax: 1.65
+  isElectricEngine: 0
+  exhaustLocalOffset: {x: -1.45, y: -0.08}
+  chassisMass: 2.8
+  gravityScale: 1
+  centerOfMassOffset: {x: 0.04, y: -0.20}
+  chassisLinearDamping: 0.025
+  chassisAngularDamping: 0.18
+  chassisMaterial: {fileID: 6200000, guid: 3a2b3c4d5e6f40038a1b2c3d4e5f0002, type: 2}
+  frontWheelMass: 0.72
+  rearWheelMass: 0.72
+  frontWheelRadius: 0.52
+  rearWheelRadius: 0.52
+  wheelLinearDamping: 0.02
+  wheelAngularDamping: 0.05
+  tireMaterial: {fileID: 6200000, guid: 3a2b3c4d5e6f40038a1b2c3d4e5f0001, type: 2}
+  drivetrainMode: 2
+  maxMotorSpeed: 1480
+  maxMotorTorque: 275
+  accelerationResponse: 7.8
+  reverseTorque: 230
+  brakingTorque: 310
+  maxForwardSpeed: 11.5
+  maxReverseSpeed: 5.8
+  brakeToReverseSpeedThreshold: 0.45
+  reverseExitSpeedThreshold: 0.75
+  forwardMotorSpeedSign: -1
+  torqueSpeedCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.6
+      value: 0.94
+      inSlope: -0.2
+      outSlope: -0.2
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0.48
+      inSlope: -1.1
+      outSlope: -1.1
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  frontSuspensionFrequency: 3.7
+  rearSuspensionFrequency: 3.7
+  frontDampingRatio: 0.44
+  rearDampingRatio: 0.44
+  suspensionAngle: 90
+  frontWheelAnchorOffset: {x: 1.02, y: -0.62}
+  rearWheelAnchorOffset: {x: -0.96, y: -0.62}
+  airRotationTorque: 32
+  maxAirAngularVelocity: 320
+  airControlResponse: 12
+  groundLayerMask:
+    serializedVersion: 2
+    m_Bits: 64
+  groundedGracePeriod: 0.03
+  minGroundNormalY: 0.15
+  simultaneousInputPriority: 0

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a2b3c4d2f566e69ae85c2bf425dbcf4, type: 3}
+  m_Name: Stage_Moon
+  m_EditorClassIdentifier: 
+  stageId: moon
+  displayName: Lunar Crater
+  description: Ultra-low lunar gravity for massive airtime and multi-flip stunts.
+  difficultyLabel: Hard
+  unlockCost: 12000
+  previewSprite: {fileID: 21300000, guid: 7a2b3c4d69de7582d9c7a4ff18886d90, type: 3}
+  terrainConfig: {fileID: 11400000, guid: aa2b3c4da434fcdd821db5b233e90db8, type: 2}
+  environmentConfig: {fileID: 11400000, guid: aa2b3c4d3243cc9758c090e7b8374729, type: 2}
+  environmentPrefab: {fileID: 100001, guid: ba2b3c4d98bf08f4823fdd210a00f82a, type: 3}
+  cameraConfig: {fileID: 11400000, guid: 5a2b3c4d5e6f40058a1b2c3d4e5f0201, type: 2}
+  collectibleConfig: {fileID: 11400000, guid: aa2b3c4d754924e220b3d879861da5d3, type: 2}
+  surfacePhysicsMaterial: {fileID: 6200000, guid: 9a2b3c4d74eb4e6bcf675a0ddd79d370, type: 2}
+  gravityY: -2.4
+  musicTrackId: music_moon
+  weatherEffect: 3
+  surfaceDustTint: {r: 0.68, g: 0.7, b: 0.75, a: 0.75}

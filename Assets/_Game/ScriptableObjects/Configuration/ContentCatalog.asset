@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a2b3c4def7f664755d2c1bbdbf375ac, type: 3}
+  m_Name: ContentCatalog
+  m_EditorClassIdentifier: 
+  defaultVehicleId: jeep_default
+  defaultStageId: countryside
+  vehicles:
+  - {fileID: 11400000, guid: 3a2b3c4d5e6f40038a1b2c3d4e5f0201, type: 2}
+  - {fileID: 11400000, guid: aa2b3c4d310b218e32c6b249ea0cbcf9, type: 2}
+  - {fileID: 11400000, guid: aa2b3c4d947f34b406a46d008bd7efe7, type: 2}
+  - {fileID: 11400000, guid: aa2b3c4d2072833cfec1c997788c396f, type: 2}
+  - {fileID: 11400000, guid: aa2b3c4d7fcad5c43846a6ad9b0bc60f, type: 2}
+  - {fileID: 11400000, guid: aa2b3c4d8d1bf50dbccda26dc884ba85, type: 2}
+  - {fileID: 11400000, guid: aa2b3c4de592a3cb0eb1d697056ac6af, type: 2}
+  - {fileID: 11400000, guid: aa2b3c4d3a931df535094172a348298f, type: 2}
+  - {fileID: 11400000, guid: aa2b3c4daa19767574eaaae73d7bae3c, type: 2}
+  - {fileID: 11400000, guid: aa2b3c4dd305430589303568e7cee3d9, type: 2}
+  stages:
+  - {fileID: 11400000, guid: aa2b3c4dae2dc19aa34efcdbc25f0e89, type: 2}
+  - {fileID: 11400000, guid: aa2b3c4d68588807e57a575bbe43479d, type: 2}
+  - {fileID: 11400000, guid: aa2b3c4d222889d01148e135bc82efec, type: 2}
+  - {fileID: 11400000, guid: aa2b3c4d58aeddcb796f7fe84ce98b6b, type: 2}
+  - {fileID: 11400000, guid: aa2b3c4d3da38bbe0e340baa0bf8b7e1, type: 2}
+  - {fileID: 11400000, guid: aa2b3c4d5fa7bd963d8d8e2796a5fdee, type: 2}
+  upgradeConfig: {fileID: 11400000, guid: aa2b3c4d730eb9fab865d77ef5e1e50c, type: 2}
+  economyConfig: {fileID: 11400000, guid: aa2b3c4d8c4ee1ce5af393ccb3f09570, type: 2}
+  audioConfig: {fileID: 11400000, guid: aa2b3c4d213c9ec65c459ec7d63f9f04, type: 2}
+  qualityConfig: {fileID: 11400000, guid: aa2b3c4dac4b723a50ce8644fbe4dea9, type: 2}
+  defaultCollectibleConfig: {fileID: 11400000, guid: aa2b3c4d754924e220b3d879861da5d3, type: 2}
+  defaultCameraConfig: {fileID: 11400000, guid: 5a2b3c4d5e6f40058a1b2c3d4e5f0201, type: 2}

@@ -1,0 +1,110 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a2b3c4d5e6f40038a1b2c3d4e5f0101, type: 3}
+  m_Name: Vehicle_Jeep_Default
+  m_EditorClassIdentifier: 
+  vehicleId: jeep_default
+  displayName: Hill Jeep
+  vehiclePrefab: {fileID: 100001, guid: 3a2b3c4d5e6f40038a1b2c3d4e5f0202, type: 3}
+  previewSprite: {fileID: 21300000, guid: ea2b3c4d5e6f40168a1b2c3d4e5f0021, type: 3}
+  chassisMass: 2
+  gravityScale: 1
+  centerOfMassOffset: {x: 0.04, y: -0.20}
+  chassisLinearDamping: 0.025
+  chassisAngularDamping: 0.18
+  chassisMaterial: {fileID: 6200000, guid: 3a2b3c4d5e6f40038a1b2c3d4e5f0002, type: 2}
+  frontWheelMass: 0.5
+  rearWheelMass: 0.5
+  frontWheelRadius: 0.38
+  rearWheelRadius: 0.38
+  wheelLinearDamping: 0.02
+  wheelAngularDamping: 0.05
+  tireMaterial: {fileID: 6200000, guid: 3a2b3c4d5e6f40038a1b2c3d4e5f0001, type: 2}
+  drivetrainMode: 2
+  maxMotorSpeed: 1850
+  maxMotorTorque: 195
+  accelerationResponse: 7.8
+  reverseTorque: 170
+  brakingTorque: 250
+  maxForwardSpeed: 10.5
+  maxReverseSpeed: 5.5
+  brakeToReverseSpeedThreshold: 0.45
+  reverseExitSpeedThreshold: 0.75
+  forwardMotorSpeedSign: -1
+  torqueSpeedCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.55
+      value: 0.98
+      inSlope: -0.2
+      outSlope: -0.2
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.85
+      value: 0.86
+      inSlope: -1
+      outSlope: -1
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0.68
+      inSlope: -1.2
+      outSlope: -1.2
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  frontSuspensionFrequency: 4.6
+  rearSuspensionFrequency: 4.6
+  frontDampingRatio: 0.48
+  rearDampingRatio: 0.48
+  suspensionAngle: 90
+  frontWheelAnchorOffset: {x: 0.95, y: -0.52}
+  rearWheelAnchorOffset: {x: -0.95, y: -0.52}
+  airRotationTorque: 32
+  maxAirAngularVelocity: 340
+  airControlResponse: 13
+  groundLayerMask:
+    serializedVersion: 2
+    m_Bits: 64
+  groundedGracePeriod: 0.03
+  minGroundNormalY: 0.15
+  simultaneousInputPriority: 0
+
+  description: Balanced classic 4x4 climber built for every hill.
+  unlockCost: 0
+  fuelCapacity: 100
+  baseFuelDrainPerSecond: 1.95
+  throttleFuelDrainPerSecond: 2.25
+  enginePitchBase: 0.85
+  enginePitchMax: 1.95
+  isElectricEngine: 0
+  exhaustLocalOffset: {x: -1.45, y: -0.08}

@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a2b3c4d5e6f40058a1b2c3d4e5f0102, type: 3}
+  m_Name: Environment_Desert_Default
+  m_EditorClassIdentifier: 
+  environmentId: desert_default
+  displayName: Red Canyon Desert
+  environmentSeed: 50501
+  skyGradientSprite: {fileID: 21300000, guid: 7a2b3c4d2cfbe5549fc4d759d418fd4c, type: 3}
+  skyTint: {r: 1, g: 1, b: 1, a: 1}
+  cameraFallbackSkyColor: {r: 0.95, g: 0.64, b: 0.32, a: 1}
+  skyDepthZ: 10
+  skySortingLayerName: Sky
+  skySortingOrder: 0
+  cloudSprites:
+  - {fileID: 21300000, guid: 5a2b3c4d5e6f40058a1b2c3d4e5f0002, type: 3}
+  - {fileID: 21300000, guid: 5a2b3c4d5e6f40058a1b2c3d4e5f0003, type: 3}
+  - {fileID: 21300000, guid: 5a2b3c4d5e6f40058a1b2c3d4e5f0004, type: 3}
+  - {fileID: 21300000, guid: 5a2b3c4d5e6f40058a1b2c3d4e5f0005, type: 3}
+  cloudCount: 0
+  cloudDriftSpeed: 0.45
+  cloudHorizontalParallax: 0.05
+  cloudVerticalParallax: 0.02
+  cloudMinAltitudeOffset: 1.6
+  cloudMaxAltitudeOffset: 5.4
+  cloudDepthZ: 8
+  cloudMinScale: 0.75
+  cloudMaxScale: 1.35
+  cloudSortingLayerName: Clouds
+  distantMountains:
+    layerName: DistantMountains
+    tileSprite: {fileID: 21300000, guid: 7a2b3c4dbdf6cc4f0740fcef8ce54ac8, type: 3}
+    horizontalParallax: 0.12
+    verticalParallax: 0.025
+    verticalOffset: -5.4
+    depthZ: 6
+    uniformScale: 1.15
+    sortingLayerName: FarBackground
+    sortingOrder: 0
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  farHills:
+    layerName: FarHills
+    tileSprite: {fileID: 21300000, guid: 7a2b3c4d21b0dd5dddf4ed800c2ffc4f, type: 3}
+    horizontalParallax: 0.24
+    verticalParallax: 0.05
+    verticalOffset: -5.0
+    depthZ: 4.5
+    uniformScale: 1.08
+    sortingLayerName: FarBackground
+    sortingOrder: 10
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  nearHills:
+    layerName: NearHills
+    tileSprite: {fileID: 21300000, guid: 7a2b3c4deb23203694d7810d8f9d9275, type: 3}
+    horizontalParallax: 0.4
+    verticalParallax: 0.09
+    verticalOffset: -4.6
+    depthZ: 3
+    uniformScale: 1.02
+    sortingLayerName: NearBackground
+    sortingOrder: 0
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  backgroundTreeSprites:
+  - {fileID: 21300000, guid: 7a2b3c4d9382106f4371c5144b7ef3f3, type: 3}
+  - {fileID: 21300000, guid: 7a2b3c4d9f85fe2e7fc61a72b6234b42, type: 3}
+  - {fileID: 21300000, guid: 7a2b3c4d9382106f4371c5144b7ef3f3, type: 3}
+  backgroundBushSprites:
+  - {fileID: 21300000, guid: 7a2b3c4d9f85fe2e7fc61a72b6234b42, type: 3}
+  - {fileID: 21300000, guid: 7a2b3c4d9382106f4371c5144b7ef3f3, type: 3}
+  vegetationHorizontalParallax: 0.58
+  vegetationVerticalParallax: 0.14
+  vegetationBaseY: -2.5
+  vegetationDepthZ: 2
+  vegetationSpacing: 5.5
+  treeMinScale: 0.5
+  treeMaxScale: 0.85
+  bushMinScale: 0.45
+  bushMaxScale: 0.8
+  vegetationSortingLayerName: Environment
+  vegetationSwayAmplitudeDegrees: 0
+  vegetationSwaySpeed: 1.35
+  terrainDecorationSprites:
+  - {fileID: 21300000, guid: 7a2b3c4d9382106f4371c5144b7ef3f3, type: 3}
+  - {fileID: 21300000, guid: 7a2b3c4d9f85fe2e7fc61a72b6234b42, type: 3}
+  - {fileID: 21300000, guid: 7a2b3c4d9f85fe2e7fc61a72b6234b42, type: 3}
+  decorationDensityPer10Units: 1.4
+  maxDecorationSlopeDegrees: 34
+  decorationVerticalOffset: -0.04
+  decorationDepthZ: 0.05
+  decorationMinScale: 0.48
+  decorationMaxScale: 0.82
+  decorationSortingLayerName: Terrain
+  decorationSortingOrder: 5
+  maxPooledDecorations: 96
